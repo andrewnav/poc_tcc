@@ -1,0 +1,14 @@
+# Ambientes Virtuais
+.venv/
+venv/
+env/
+
+# Configurações Sensíveis
+.env
+
+# Banco de Dados Local
+chroma_db/
+
+# Cache do Python
+__pycache__/
+*.py[cod]

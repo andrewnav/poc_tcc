@@ -1,0 +1,14 @@
+[project]
+name = "poc-tcc"
+version = "0.1.0"
+description = "PoC de RAG para TCC"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "langchain>=0.2.16",
+    "langchain-chroma>=1.1.0",
+    "langchain-community>=0.4.1",
+    "langchain-openai>=1.1.11",
+    "pypdf>=6.9.0",
+    "python-dotenv>=1.2.2",
+]
